@@ -5,29 +5,59 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Toiro Apps</title>
 <meta name="description" content="Toiro Apps: juegos para el celu con humor argentino.">
+<meta name="theme-color" content="#fdf1dc">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Toiro Apps">
+<meta property="og:description" content="Juegos para el celu con humor argentino.">
+<meta property="og:url" content="https://toiroapps.github.io/">
+<meta property="og:image" content="https://toiroapps.github.io/img/compartir.png">
 <link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+<header class="cabecera"><div class="ancho">
+  <a href="index.html"><img src="img/logo-toiro-apps.svg" alt="Toiro Apps" width="1731" height="460"></a>
+  <nav><a href="#juegos">Juegos</a><a href="#contacto">Contacto</a></nav>
+</div></header>
 <main>
-<header><img src="img/toiro-apps-logo.png" alt="Toiro Apps"></header>
-<p style="text-align:center;font-size:1.2em">Juegos para el celu, hechos con mate y humor bien argentino.</p>
-
-<section class="juego">
-  <img src="img/icono-sabes-o-chamuyas.png" alt="Ícono de ¿Sabés o Chamuyás?">
+<section class="portada"><div class="ancho">
   <div>
-    <h2>¿Sabés o Chamuyás?</h2>
+    <h1>Juegos para el celu, hechos con mate y humor bien argentino.</h1>
+    <p>Toiro quiere decir “diez colores” en japonés. Son los diez de nuestra cruceta.</p>
+  </div>
+  <svg class="cruceta" viewBox="-200 -200 400 400" aria-hidden="true">
+      <path fill="#ff4d5a" d="M-64-138v-34a24 24 0 0 1 24-24h80a24 24 0 0 1 24 24v34z"/>
+      <path fill="#ff8736" d="M-64-130H64v58H-64z"/>
+      <path fill="#ffc233" d="M138-64h34a24 24 0 0 1 24 24v80a24 24 0 0 1-24 24h-34z"/>
+      <path fill="#b3d63f" d="M72-64h58V64H72z"/>
+      <path fill="#34b87a" d="M64 138v34a24 24 0 0 1-24 24h-80a24 24 0 0 1-24-24v-34z"/>
+      <path fill="#1fb8b8" d="M-64 72H64v58H-64z"/>
+      <path fill="#3d9df2" d="M-138 64h-34a24 24 0 0 1-24-24v-80a24 24 0 0 1 24-24h34z"/>
+      <path fill="#4c5fe3" d="M-130-64h58V64h-58z"/>
+      <path fill="#8d52dc" d="M-64-64H64V64H-64z"/>
+      <circle fill="#f4619f" r="36.5"/>
+    </svg>
+</div></section>
+<div class="tira" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<section class="juego" id="juegos"><div class="ancho">
+  <img class="banner" src="img/sabes-o-chamuyas.jpg" width="1024" height="500" alt="¿Sabés o Chamuyás? con Matecito">
+  <div>
+    <div class="titulo"><img src="img/icono-sabes-o-chamuyas.png" width="512" height="512" alt=""><h2>¿Sabés o Chamuyás?</h2></div>
     <p>La trivia más argenta del barrio. 8 niveles del Barrio a la Casa Rosada, modo Supervivencia y 256 preguntas de comida, fútbol, lunfardo, geografía, historia y costumbres.</p>
     <a class="boton" href="https://play.google.com/store/apps/details?id=com.toiroapps.sabesochamuyas">Descargalo en Google Play</a>
   </div>
-</section>
-<img class="banner" src="img/sabes-o-chamuyas.jpg" alt="¿Sabés o Chamuyás? con Matecito">
-
-<h2>Contacto</h2>
-<p>¿Encontraste un error, tenés una pregunta para sumar o querés decirnos algo? Escribinos a <a href="mailto:toiroapps@gmail.com">toiroapps@gmail.com</a>.</p>
-<p><a href="privacidad.html">Política de privacidad</a></p>
-
-<footer>© 2026 Toiro Apps</footer>
+</div></section>
+<section class="contacto" id="contacto"><div class="ancho">
+  <div><h2>Contacto</h2>
+  <p>¿Encontraste un error, tenés una pregunta para sumar o querés decirnos algo? Escribinos.</p></div>
+  <p class="mail"><a href="mailto:toiroapps@gmail.com">toiroapps@gmail.com</a></p>
+</div></section>
 </main>
+<footer class="pie"><div class="ancho">
+  <img src="img/logo-toiro-apps-oscuro.svg" alt="Toiro Apps" width="1731" height="460">
+  <a href="privacidad.html">Política de privacidad</a>
+  <span>© 2026 Toiro Apps</span>
+</div></footer>
 </body>
 </html>
