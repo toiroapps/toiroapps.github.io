@@ -1,0 +1,35 @@
+NAME
+Twisty Blocks: Block Puzzle
+
+SHORT DESCRIPTION
+Fit, twist and clear: blocks, combos, levels and a new challenge every day.
+
+FULL DESCRIPTION
+Fit the pieces together, fill rows or columns and clear the board. Twisty Blocks is a block puzzle on an 8x8 board that’s easy to pick up and gives you room to think about every move.
+
+You get three pieces at a time. Drag them onto the board and, if one doesn’t fit, tap it to rotate it. Rotations are limited, so save them for when you need them. Earn more by chaining combos or clearing three lines at once.
+
+THREE GAME MODES
+• Classic: play with no time limit and beat your best score. Your game saves itself.
+• Adventure: levels with different goals. Score points, collect gems or break stones before you run out of pieces, and earn up to three stars.
+• Daily challenge: a different game every day. Come back the next day to keep your streak going.
+
+COMBOS AND POWER-UPS
+• Clear several lines together or in a row to multiply your points.
+• Hammer: smashes one block.
+• Bomb: clears a 3x3 area.
+• Shuffle: swaps the pieces in your tray.
+
+MISSIONS AND THEMES
+• Three missions a day that earn you coins.
+• Seven color themes, including a high-contrast one.
+• Get power-ups and themes with the coins you earn in the game.
+
+ABOUT THE ADS
+Twisty Blocks shows ads in the menus and, sometimes, between games. None of them interrupt a game in progress. There are also optional ads that give you coins, power-ups or the chance to keep playing.
+A single one-time purchase removes the banner and the ads between games. The optional rewarded ads stay available.
+
+Found a problem or have an idea? Write to us at toiroapps@gmail.com.
+
+RELEASE NOTES
+First version of Twisty Blocks: Classic, Adventure and Daily challenge modes, with missions, power-ups and seven themes. Available in English and Spanish.
